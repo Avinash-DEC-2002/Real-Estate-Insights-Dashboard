@@ -28,21 +28,18 @@ The project transforms real estate data into meaningful visual insights through 
 
 ## 📊 Dashboard Sheets & Visualizations
 
-The project includes the following visualizations:
-
-1. **Total Sale Amount by Town** – Compares total property sales across different towns using a horizontal bar chart.
-2. **Year-over-Year Sales** – Displays annual sales trends and changes over time using a line chart.
-3. **Distribution of Property Types** – Visualizes the distribution of different property categories using a pie chart.
+1. **Total Sale Amount by Town** – Compares total property sales across different towns.
+2. **Year-over-Year Sales** – Displays annual sales trends and changes over time.
+3. **Distribution of Property Types** – Visualizes the distribution of different property categories.
 4. **Highlight Table** – Compares average sales ratios across towns and residential property types.
 5. **Treemap** – Represents the composition of residential property types.
 6. **Mapping & Time Analysis** – Provides geographical and sales-related analysis.
 7. **Monthly Sales Trend** – Displays monthly changes in total sale amounts.
-8. **Parameter Toggle** – Allows users to switch between available sales measures for comparison.
+8. **Parameter Toggle** – Allows users to switch between available sales measures.
 
-## 📈 Dashboard Features
+## ⚙️ Key Features
 
 - Interactive Tableau Dashboard
-- Real Estate Sales Analysis
 - Town-wise Sales Comparison
 - Year-over-Year Sales Trends
 - Property Type Distribution
@@ -86,25 +83,21 @@ The project includes the following visualizations:
 ### 10. Real Estate Dashboard
 ![Real Estate Dashboard](Screenshot%20%28103%29.png)
 
-## 📂 Repository Structure
+## 📂 Project Files
 
-```text
-Real-Estate-Insights-Dashboard/
-│
-├── README.md
-├── Real_Estate_Insights_Dashboard.twbx
-│
-├── Screenshot (94).png
-├── Screenshot (95).png
-├── Screenshot (96).png
-├── Screenshot (97).png
-├── Screenshot (98).png
-├── Screenshot (99).png
-├── Screenshot (101).png
-├── Screenshot (102).png
-├── Screenshot (103).png
-└── Screenshot (104).png
-```
+| File Name | Description |
+|---|---|
+| [📊 Tableau Workbook (.twbx)](Real_Estate_Insights_Dashboard.twbx) | Complete Tableau Project |
+| [Screenshot 94](Screenshot%20%2894%29.png) | Total Sale Amount by Town |
+| [Screenshot 95](Screenshot%20%2895%29.png) | Year-over-Year Sales |
+| [Screenshot 96](Screenshot%20%2896%29.png) | Distribution of Property Types |
+| [Screenshot 97](Screenshot%20%2897%29.png) | Highlight Table |
+| [Screenshot 98](Screenshot%20%2898%29.png) | Treemap |
+| [Screenshot 99](Screenshot%20%2899%29.png) | Mapping & Time Analysis |
+| [Screenshot 101](Screenshot%20%28101%29.png) | Monthly Sales Trend |
+| [Screenshot 102](Screenshot%20%28102%29.png) | Parameter Toggle |
+| [Screenshot 103](Screenshot%20%28103%29.png) | Real Estate Dashboard |
+| [Screenshot 104](Screenshot%20%28104%29.png) | Real Estate Story |
 
 ## 💡 Project Outcome
 
