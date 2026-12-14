@@ -88,16 +88,7 @@ The project transforms real estate data into meaningful visual insights through 
 | File Name | Description |
 |---|---|
 | [📊 Tableau Workbook (.twbx)](Real_Estate_Insights_Dashboard.twbx) | Complete Tableau Project |
-| [Screenshot 94](Screenshot%20%2894%29.png) | Total Sale Amount by Town |
-| [Screenshot 95](Screenshot%20%2895%29.png) | Year-over-Year Sales |
-| [Screenshot 96](Screenshot%20%2896%29.png) | Distribution of Property Types |
-| [Screenshot 97](Screenshot%20%2897%29.png) | Highlight Table |
-| [Screenshot 98](Screenshot%20%2898%29.png) | Treemap |
-| [Screenshot 99](Screenshot%20%2899%29.png) | Mapping & Time Analysis |
-| [Screenshot 101](Screenshot%20%28101%29.png) | Monthly Sales Trend |
-| [Screenshot 102](Screenshot%20%28102%29.png) | Parameter Toggle |
-| [Screenshot 103](Screenshot%20%28103%29.png) | Real Estate Dashboard |
-| [Screenshot 104](Screenshot%20%28104%29.png) | Real Estate Story |
+
 
 ## 💡 Project Outcome
 
